@@ -1,4 +1,5 @@
 ## Hi there 👋
+I'm trying enhance my technical skills using copilot, happy learning
 
 <!--
 **ptarweka/ptarweka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
